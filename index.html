@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icing On The Cake | Cinematic Bakery Experience</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Preloader Screen -->
+    <div id="loading">
+        <div class="loader-inner">
+            <div class="spinner"></div>
+            <p id="progress-text">0%</p>
+            <p class="loader-label">Preparing your experience</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">Icing On The Cake</a>
+        <div class="nav-links" id="nav-links">
+            <a href="#">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Our Story</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#order" class="btn-order">Order Now</a>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <div class="mobile-nav-links">
+            <a href="#" onclick="closeMobileNav()">Home</a>
+            <a href="#menu" onclick="closeMobileNav()">Menu</a>
+            <a href="#gallery" onclick="closeMobileNav()">Our Story</a>
+            <a href="#reviews" onclick="closeMobileNav()">Reviews</a>
+            <a href="#order" class="btn-order" onclick="closeMobileNav()">Order Now</a>
+        </div>
+    </div>
+
+    <!-- Fixed Canvas Background -->
+    <div class="fixed-background">
+        <canvas id="hero-canvas"></canvas>
+        <div class="canvas-overlay"></div>
+    </div>
+
+    <!-- Fixed Text Scenes -->
+    <div class="animation-scenes-container">
+        <div id="scene-1" class="scene-text">
+            <span class="scene-eyebrow">Est. 2018</span>
+            <h2>Fresh<br><em>Ingredients</em></h2>
+        </div>
+
+        <div id="scene-2" class="scene-text">
+            <span class="scene-eyebrow">Made by hand</span>
+            <h2>Handcrafted<br><em>Cakes</em></h2>
+        </div>
+
+        <div id="scene-3" class="scene-text">
+            <span class="scene-eyebrow">With love</span>
+            <h2>Sweet Moments<br><em>Made Fresh</em></h2>
+        </div>
+
+        <!-- Scroll Hint -->
+        <div class="scroll-hint" id="scroll-hint">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </div>
+
+    <!-- Spacer that drives the animation -->
+    <div class="scroll-container"></div>
+
+    <!-- Content Sections Revealed after animation -->
+    <div class="content-wrapper">
+
+        <!-- Decorative Wave Divider -->
+        <div class="section-divider">
+            <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fdfbf7" />
+            </svg>
+        </div>
+
+        <!-- Menu Section -->
+        <section id="menu">
+            <div class="section-header">
+                <span class="section-tag">Our Offerings</span>
+                <h2 class="section-title">Signature Cakes<br>& Pastries</h2>
+                <p class="section-subtitle">Every creation is a small act of love, baked fresh daily.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card reveal">
+                    <div class="card-img-placeholder"
+                        style="background: linear-gradient(135deg, #ffb3c6 0%, #ffc2d1 100%);">
+                        🍰
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Red Velvet Pastry</h3>
+                            <span class="card-price">₹280</span>
+                        </div>
+                        <p>Experience the rich, velvety texture paired with our signature creamy frosting.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </div>
+                <div class="card reveal">
+                    <div class="card-img-placeholder"
+                        style="background: linear-gradient(135deg, #98c1d9 0%, #e0fbfc 100%);">
+                        🌈
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Rainbow Cake</h3>
+                            <span class="card-price">₹420</span>
+                        </div>
+                        <p>Six layers of vibrant colors, tasting just as magical as it looks.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </div>
+                <div class="card reveal">
+                    <div class="card-img-placeholder"
+                        style="background: linear-gradient(135deg, #e9c46a 0%, #fdf0d5 100%);">
+                        🍪
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Chocolate Chip Pastry</h3>
+                            <span class="card-price">₹220</span>
+                        </div>
+                        <p>Classic fluffy pastry loaded with premium dark Belgian chocolate chips.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </div>
+                <div class="card reveal">
+                    <div class="card-img-placeholder"
+                        style="background: linear-gradient(135deg, #4a3f35 0%, #6a5a4b 100%);">
+                        🍫
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Italiano Dark Chocolate</h3>
+                            <span class="card-price">₹350</span>
+                        </div>
+                        <p>A decadent treat crafted with authentic Italian dark chocolate.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </div>
+                <div class="card reveal">
+                    <div class="card-img-placeholder"
+                        style="background: linear-gradient(135deg, #d5bdaf 0%, #e3d5ca 100%);">
+                        🥤
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Choco Brownie Shake</h3>
+                            <span class="card-price">₹190</span>
+                        </div>
+                        <p>Thick, creamy chocolate shake topped with freshly baked brownie bits.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bakery Experience Section -->
+        <section id="gallery" class="experience-section">
+            <div class="flex-container reveal">
+                <div class="split-content">
+                    <span class="section-tag">Our Philosophy</span>
+                    <h2 class="section-title left-align">The Bakery<br><em>Experience</em></h2>
+                    <p class="experience-text">
+                        Step into our bakery and experience the aroma of fresh baking. We use only the finest
+                        ingredients to create moments of pure delight. Every creation is crafted by hand and baked with
+                        love
+                        to ensure your celebrations are perfect down to the finest crumb.
+                    </p>
+                    <div class="stat-row">
+                        <div class="stat">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">Years Baking</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50k+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">120+</span>
+                            <span class="stat-label">Cake Varieties</span>
+                        </div>
+                    </div>
+                    <a href="#gallery" class="btn-order mt-2">Explore the Process</a>
+                </div>
+                <div class="split-image">
+                    <div class="image-blob">👨‍🍳</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section id="reviews">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Customers<br><em>Are Saying</em></h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal">
+                    <div class="review-quote">"</div>
+                    <p class="review-text">I'm regular here.... But this time icing on cake disappointed me with its
+                        deserts...... i got red velvet pastry and choco chip pastry for me and my friend..... it wasn't
+                        fresh also it tasted like vegetable oil for some reason 😖. I couldn't eat it and had to throw
+                        away.... It was first time 😷 ...</p>
+                    <div class="review-footer">
+                        <div class="review-avatar">B</div>
+                        <div>
+                            <p class="review-author">Bhinnata R B</p>
+                            <div class="review-stars">★★★★☆</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal featured-review">
+                    <div class="review-quote">"</div>
+                    <p class="review-text">The ambience is really good. A number of cakes, pastries, puffs and other
+                        bakery items are available here. In addition to this, it also offers snacks and you can also
+                        organise birthday parties here. Everything is nice and the service is ...</p>
+                    <div class="review-footer">
+                        <div class="review-avatar">K</div>
+                        <div>
+                            <p class="review-author">Kashish Chhabriya</p>
+                            <div class="review-stars">★★★★☆</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal">
+                    <div class="review-quote">"</div>
+                    <p class="review-text">Amazing place for getting a variety of Cakes, Pastries and other foods like👉
+                        Pizza, White sauce pasta, Cheese ball, Cup cake n many more😜 The ambiance of this place is cool
+                        and calm and the service is also good. friendly staff...</p>
+                    <div class="review-footer">
+                        <div class="review-avatar">N</div>
+                        <div>
+                            <p class="review-author">Neha Kanojiya</p>
+                            <div class="review-stars">★★★★☆</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="order">
+            <div class="final-cta reveal">
+                <div class="cta-decoration cta-dec-1"></div>
+                <div class="cta-decoration cta-dec-2"></div>
+                <span class="section-tag light">Ready to indulge?</span>
+                <h2>Order Your Cake<br><em>Today</em></h2>
+                <p>Experience the finest handcrafted cakes delivered straight to your door. Fresh, always.</p>
+                <a href="#order" class="btn-order btn-large">Order Online →</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-inner">
+                <a href="#" class="logo footer-logo">Icing On The Cake</a>
+                <div class="footer-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+                <p>&copy; 2026 Icing On The Cake. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
